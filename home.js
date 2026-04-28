@@ -1,0 +1,43 @@
+(function () {
+  const base = window.TS_SITE_CONFIG;
+  const L = (window.TS_LANG && window.TS_LANG.get && window.TS_LANG.get()) || "ru";
+  if (!base || !base.locales) return;
+
+  const loc = base.locales[L] || base.locales.ru;
+  const ui = (loc && loc.ui) || {};
+
+  if (L === "en") document.documentElement.lang = "en";
+  else document.documentElement.lang = "ru";
+
+  if (loc.homeTitle) document.title = loc.homeTitle;
+  if (loc.homeDescription) {
+    const m = document.querySelector('meta[name="description"]');
+    if (m) m.setAttribute("content", loc.homeDescription);
+  }
+
+  const card = document.querySelector(".home__link");
+  if (card && ui.homeCardAria) card.setAttribute("aria-label", ui.homeCardAria);
+
+  const shot = document.querySelector(".home__shot");
+  if (shot && ui.homeShotAlt) shot.setAttribute("alt", ui.homeShotAlt);
+
+  const skip = document.getElementById("i18n-skip");
+  if (skip && ui.skipToContent) skip.textContent = ui.skipToContent;
+
+  if (ui.langSwitchAria) {
+    const sw = document.getElementById("lang-switch");
+    if (sw) sw.setAttribute("aria-label", ui.langSwitchAria);
+  }
+
+  if (window.TS_LANG && window.TS_LANG.hrefWithLang) {
+    document.querySelectorAll("a.ts-lang-href").forEach((a) => {
+      const h = a.getAttribute("href");
+      if (h) a.setAttribute("href", window.TS_LANG.hrefWithLang(h));
+    });
+  }
+
+  document.querySelectorAll(".lang-switch__link").forEach((a) => {
+    if (a.getAttribute("data-lang") === L) a.setAttribute("aria-current", "true");
+    else a.removeAttribute("aria-current");
+  });
+})();
