@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <title>Кабинет — soundpartners</title>
+    <meta name="description" content="Личный кабинет soundpartners: купленные плагины." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#account-main" id="i18n-skip">К содержанию</a>
+    <header class="header">
+      <div class="header__bar">
+        <a class="header__logo ts-lang-href" href="index.html">
+          <img src="assets/mdc-logo-gold.svg" width="200" height="40" alt="MDC" />
+          <span class="header__product">soundpartners</span>
+        </a>
+        <div class="header__right">
+          <nav class="nav" id="account-nav" aria-label="Навигация">
+            <a class="ts-lang-href" href="saturator.html" id="account-nav-store">Плагины</a>
+            <a class="ts-lang-href" href="about.html" id="account-nav-about">О нас</a>
+            <a class="ts-lang-href" href="account.html" aria-current="page" id="account-nav-account">Кабинет</a>
+          </nav>
+          <div class="lang-switch" id="lang-switch" aria-label="Язык">
+            <a class="lang-switch__link" href="?lang=ru" data-lang="ru">RU</a>
+            <span class="lang-switch__sep" aria-hidden="true">·</span>
+            <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="account-main" class="page page--account">
+      <section class="account-head">
+        <div>
+          <h1 class="h2 h2--lg" id="account-title">Кабинет</h1>
+          <p class="apple-lead" id="account-lead" style="max-width: none">
+            Здесь лежат купленные плагины.
+          </p>
+          <p class="order-status" id="account-status" role="status" aria-live="polite" hidden></p>
+        </div>
+        <a class="btn-ghost" id="account-logout" href="/api/auth-logout">Выйти</a>
+      </section>
+
+      <section class="account-products" id="account-products" aria-live="polite">
+        <p class="order-status" id="account-loading">Загружаю покупки...</p>
+      </section>
+    </main>
+
+    <template id="account-product-template">
+      <article class="account-product">
+        <div class="account-product__main">
+          <p class="account-product__eyebrow" data-version></p>
+          <h2 class="account-product__title" data-name></h2>
+        </div>
+        <div class="account-product__downloads">
+          <p class="account-product__download-note" data-install-note></p>
+          <div class="account-product__download-list" data-downloads></div>
+          <div class="account-product__manual" data-manual hidden>
+            <span class="account-product__manual-label" data-manual-label></span>
+            <a class="account-manual-link" data-manual-ru href="#" rel="noopener"></a>
+            <span class="account-product__manual-sep" aria-hidden="true">·</span>
+            <a class="account-manual-link" data-manual-en href="#" rel="noopener"></a>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <footer class="footer">
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a class="ts-lang-href" data-legal-link="contacts" href="contacts.html">Контакты</a>
+        <a class="ts-lang-href" data-legal-link="payment" href="payment.html">Порядок оплаты</a>
+        <a class="ts-lang-href" data-legal-link="refund" href="refund.html">Возврат и отмена</a>
+        <a class="ts-lang-href" data-legal-link="offer" href="offer.html">Оферта</a>
+        <a class="ts-lang-href" data-legal-link="privacy" href="privacy.html">Персональные данные</a>
+      </nav>
+      <p class="footer__fine">soundpartners</p>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="site-config.js"></script>
+    <script src="analytics.js"></script>
+    <script src="page-i18n.js"></script>
+    <script src="legal-links.js" defer></script>
+    <script src="account.js" defer></script>
+  </body>
+</html>

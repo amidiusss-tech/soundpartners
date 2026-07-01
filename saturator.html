@@ -3,37 +3,65 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Testosterone Saturator</title>
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <title>Testosterone Saturator — VST3-сатуратор</title>
     <meta
       name="description"
-      content="VST3 сатуратор. Открытая лавка: скачай, поддержи, если хочешь."
+      content="Testosterone Saturator от soundpartners — VST3-сатуратор для гитары, баса, барабанов, 808, вокала и синтов. Плотность, напор, гармоники и агрессивный окрас."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="canonical" href="https://soundpartners.ru/saturator" />
+    <meta property="og:site_name" content="soundpartners" />
+    <meta property="og:title" content="Testosterone Saturator — VST3-сатуратор" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://soundpartners.ru/saturator" />
+    <meta property="og:description" content="VST3-сатуратор для гитары, баса, барабанов, 808, вокала и синтов. Плотность, напор, гармоники и агрессивный окрас." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Testosterone Saturator",
+        "alternateName": "Тестостерон Сатуратор",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "VST3 saturator for density, punch, harmonics, and aggressive color in music production.",
+        "url": "https://soundpartners.ru/saturator",
+        "publisher": {
+          "@type": "Organization",
+          "name": "soundpartners",
+          "alternateName": "саундпартнерс",
+          "url": "https://soundpartners.ru/",
+          "email": "soundpartners@inbox.ru"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "499",
+          "priceCurrency": "RUB",
+          "availability": "https://schema.org/InStock",
+          "url": "https://soundpartners.ru/order"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="fonts.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#content" id="i18n-skip">К содержанию</a>
     <header class="header">
-      <a class="header__logo ts-lang-href" href="index.html" id="top">
-        <img src="assets/mdc-logo.svg" width="200" height="40" alt="MDC" />
-        <span class="header__product" data-product-name>Testosterone Saturator</span>
-      </a>
-      <div class="header__right">
-        <nav class="nav" id="nav-inpage" aria-label="По странице">
-          <a class="ts-lang-href" href="index.html"><span id="i18n-nav-home">Главная</span></a>
-          <a href="#split"><span id="i18n-nav-soft">Софт</span></a>
-          <a href="#h-payment"><span id="i18n-nav-stall">Оплата</span></a>
-          <a href="#download"><span id="i18n-nav-dl">Загрузки</span></a>
-        </nav>
-        <div class="lang-switch" id="lang-switch" aria-label="Язык">
-          <a class="lang-switch__link" href="?lang=ru" data-lang="ru">RU</a>
-          <span class="lang-switch__sep" aria-hidden="true">·</span>
-          <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
+      <div class="header__bar">
+        <a class="header__logo ts-lang-href" href="index.html" id="top">
+          <img id="i18n-site-logo" src="assets/mdc-logo-gold.svg" width="200" height="40" alt="MDC" />
+          <span class="header__product" data-product-name>Testosterone Saturator</span>
+        </a>
+        <div class="header__right">
+          <nav class="nav" id="nav-inpage" aria-label="По странице">
+            <a class="ts-lang-href" href="about.html"><span id="i18n-nav-about">О нас</span></a>
+            <a class="ts-lang-href" href="account.html"><span id="i18n-nav-account">Кабинет</span></a>
+          </nav>
+          <div class="lang-switch" id="lang-switch" aria-label="Язык">
+            <a class="lang-switch__link" href="?lang=ru" data-lang="ru">RU</a>
+            <span class="lang-switch__sep" aria-hidden="true">·</span>
+            <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
+          </div>
         </div>
       </div>
     </header>
@@ -43,7 +71,7 @@
         <img
           class="page__heading-hero-img"
           id="i18n-heading-hero"
-          src="assets/heading-hero.png"
+          src="assets/heading-hero.webp"
           alt="Testosterone Saturator"
           width="1536"
           height="1024"
@@ -56,7 +84,7 @@
           <img
             id="i18n-hero-tagline-img"
             class="hero-tagline__img"
-            src="assets/hero-tagline-ru.png"
+            src="assets/hero-tagline-ru.webp"
             alt=""
             width="400"
             height="400"
@@ -72,7 +100,7 @@
           <img
             id="i18n-hero-tagline-2-img"
             class="hero-tagline__img"
-            src="assets/hero-pitch-ru.png"
+            src="assets/hero-pitch-ru.webp"
             alt=""
             width="400"
             height="400"
@@ -82,27 +110,31 @@
         </div>
       </div>
       <div class="hero-bottom">
-        <img
-          class="hero-bottom__img"
-          src="assets/hero-bottom-ru.png"
-          alt=""
-          width="900"
-          height="900"
-          loading="eager"
-          decoding="async"
-        />
-        <p class="hero-punchline hero-punchline--overlay" id="hero-punchline">
-          <span class="hero-punchline__line hero-punchline__line--nowrap" id="hero-punchline-line-1">НАСЫТЬ СВОЙ ЗВУК ГАРМОНАМИ</span>
-          <span class="hero-punchline__line hero-punchline__line--nowrap" id="hero-punchline-line-2">ВМЕСТЕ С НОВЫМ</span>
-          <span class="hero-punchline__line hero-punchline__line--strong hero-punchline__line--nowrap" id="hero-punchline-line-3">ТЕСТОСТЕРОНОВЫМ САТУРАТОРОМ!!!</span>
-        </p>
+        <div class="hero-bottom__zoom">
+          <img
+            id="i18n-hero-bottom"
+            class="hero-bottom__img"
+            src="assets/hero-bottom-ru.webp"
+            alt=""
+            width="900"
+            height="900"
+            loading="eager"
+            decoding="async"
+          />
+          <p class="hero-punchline hero-punchline--overlay" id="hero-punchline">
+            <span class="hero-punchline__line hero-punchline__line--nowrap" id="hero-punchline-line-1">НАСЫТЬ СВОЙ ЗВУК ГАРМОНИКАМИ</span>
+            <span class="hero-punchline__line hero-punchline__line--nowrap" id="hero-punchline-line-2">ВМЕСТЕ С НОВЫМ</span>
+            <span class="hero-punchline__line hero-punchline__line--strong hero-punchline__line--nowrap" id="hero-punchline-line-3">ТЕСТОСТЕРОНОВЫМ САТУРАТОРОМ!!!</span>
+          </p>
+        </div>
       </div>
       <section class="card card--intro product-hero" aria-labelledby="h1">
         <div class="card__row product-hero__row">
           <figure class="product-hero__shot product-hero__shot--plain">
             <img
+              id="i18n-hero-left"
               class="product-hero__plain-img"
-              src="assets/hero-left-ru.png"
+              src="assets/hero-left-ru.webp"
               alt=""
               width="760"
               height="420"
@@ -113,146 +145,127 @@
           <figure class="hero__preview product-hero__shot">
             <img
               id="i18n-plugin-shot"
-              src="assets/plugin-preview.png"
+              src="assets/plugin-preview-ru.webp"
               alt="Интерфейс плагина Testosterone Saturator"
               width="760"
               height="420"
               loading="eager"
               decoding="async"
             />
+            <div class="product-hero__price" aria-hidden="true">
+              <img
+                id="i18n-product-price"
+                class="product-hero__price-img"
+                src="assets/ruprise.webp"
+                alt=""
+                width="512"
+                height="512"
+                loading="eager"
+                decoding="async"
+              />
+            </div>
           </figure>
-        </div>
-        <div class="card__copy product-hero__copy product-hero__copy--below">
-          <h1 class="apple-title" id="h1" data-product-name>Testosterone Saturator</h1>
-          <p class="apple-lead" id="description"></p>
         </div>
       </section>
       <section class="get-cta" aria-label="Получить плагин">
-        <a class="btn-get ts-lang-href" href="order.html">МНЕ ЭТО НАДО</a>
+        <a class="btn-get ts-lang-href" id="hero-download-cta" href="order.html">МНЕ ЭТО НАДО</a>
+      </section>
+      <section class="card card--desc-features" id="split" aria-labelledby="h1 h-features">
+        <div class="desc-features-grid">
+          <div class="desc-features-grid__left">
+            <h1 class="apple-title" id="h1" data-product-name>Testosterone Saturator</h1>
+            <p class="apple-lead" id="description"></p>
+          </div>
+          <div class="desc-features-grid__right">
+            <h2 class="h2" id="h-features">Возможности</h2>
+            <ul class="feature-list" id="feature-list"></ul>
+          </div>
+        </div>
       </section>
 
-      <div class="grid-2" id="split">
-        <section class="card" aria-labelledby="h-features">
-          <h2 class="h2" id="h-features">Возможности</h2>
-          <ul class="feature-list" id="feature-list"></ul>
-        </section>
-        <section class="card" aria-labelledby="h-payment">
-          <h2 class="h2" id="h-payment">Оплата</h2>
-          <div class="copy-muted">
-            <p id="payment-p1"></p>
-            <p id="payment-p2"></p>
+      <section class="card card--demo" id="demo" aria-labelledby="demo-title">
+        <div class="demo-copy">
+          <p class="demo-eyebrow" id="demo-eyebrow">Демо</p>
+          <h2 class="h2" id="demo-title">Послушать в действии</h2>
+        </div>
+        <div class="demo-player" id="demo-player">
+          <div class="demo-track" id="demo-track-control">
+            <button class="demo-track__button" id="demo-track-button" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="demo-track-menu">
+              <span class="demo-track__current" id="demo-track-current">Гитара</span>
+              <span class="demo-track__chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="demo-track__menu" id="demo-track-menu" role="listbox" hidden></div>
           </div>
-          <a
-            class="btn-light-solid ts-lang-href"
-            id="payment-primary"
-            href="order.html"
-            >Оплатить</a
-          >
-        </section>
-      </div>
+          <button class="demo-play" id="demo-play" type="button" aria-label="Воспроизвести">
+            <span class="demo-play__icon" id="demo-play-icon" aria-hidden="true">▶</span>
+          </button>
+          <div class="demo-timeline">
+            <input class="demo-progress" id="demo-progress" type="range" min="0" max="1000" value="0" step="1" />
+            <div class="demo-time" id="demo-time">0:00 / 0:00</div>
+          </div>
+          <button class="demo-toggle" id="demo-toggle" type="button" aria-pressed="false">
+            <span class="demo-toggle__dot" aria-hidden="true"></span>
+            <span id="demo-toggle-text">Плагин выкл</span>
+          </button>
+        </div>
+        <p class="demo-status" id="demo-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card card--faq" id="faq" aria-labelledby="faq-title">
+        <h2 class="h2" id="faq-title">FAQ</h2>
+        <dl class="faq-list" id="faq-list"></dl>
+      </section>
 
       <section
         class="card card--dl"
         id="download"
         aria-labelledby="downloads-title"
       >
-        <div class="glow-orb glow-orb--1" aria-hidden="true"></div>
-        <div class="glow-orb glow-orb--2" aria-hidden="true"></div>
-        <div class="grid-bg" aria-hidden="true"></div>
-
-        <div class="dl-header">
-          <div>
-            <h2 class="h2 h2--lg" id="downloads-title">Загрузки</h2>
-            <p class="dl-lead" id="downloads-lead"></p>
-          </div>
-          <div class="dl-meta">
-            <p class="mono" id="downloads-slug">TESTOSTERONE_SATURATOR</p>
-            <p class="mono mono--accent" id="downloads-build">win-x64</p>
-          </div>
-        </div>
-
-        <div class="waveform-wrap" aria-hidden="true">
-          <div class="waveform-grid"></div>
-          <svg class="waveform" viewBox="0 0 960 72" preserveAspectRatio="none">
-            <defs>
-              <linearGradient id="es-soft-wave" x1="0" x2="1" y1="0" y2="0">
-                <stop offset="0%" stop-color="rgba(56, 189, 248, 0.95)" />
-                <stop offset="52%" stop-color="rgba(168, 85, 247, 0.9)" />
-                <stop offset="100%" stop-color="rgba(251, 191, 36, 0.75)" />
-              </linearGradient>
-              <filter id="es-soft-glow" x="-20%" y="-60%" width="140%" height="220%">
-                <feGaussianBlur stdDeviation="2.2" result="b" />
-                <feMerge>
-                  <feMergeNode in="b" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
-            <polyline
-              fill="none"
-              stroke="url(#es-soft-wave)"
-              stroke-width="2.25"
-              stroke-linejoin="round"
-              stroke-linecap="round"
-              filter="url(#es-soft-glow)"
-              points="0,44 26,44 34,18 48,58 62,22 76,52 90,16 104,50 118,28 132,56 146,20 160,48 174,30 188,54 202,24 216,46 230,14 244,52 258,34 272,50 286,26 300,44 314,20 328,48 342,32 356,50 370,18 384,44 398,28 412,46 426,22 440,52 454,16 468,48 482,30 496,54 510,24 524,46 538,14 552,50 566,36 580,48 594,22 608,52 622,18 636,46 650,30 664,50 678,26 692,44 706,20 720,48 734,34 748,52 762,24 776,46 790,16 804,50 818,32 832,54 846,22 860,48 874,28 888,46 902,20 916,44 930,36 944,48 960,44"
-            />
-          </svg>
-        </div>
-
         <ul class="platform-list" role="list">
           <li class="platform">
-            <span class="platform__line" aria-hidden="true"></span>
-            <div class="platform__icon"
-              ><img src="assets/windows-logo.png" width="88" height="88" alt="" decoding="async"
-            /></div>
-            <div class="platform__text">
-              <p class="platform__name" id="win-label">Windows</p>
-              <p class="platform__meta mono" id="win-meta">zip</p>
+            <div class="platform__icon">
+              <img src="assets/windows-logo.webp" width="88" height="88" alt="" decoding="async" />
             </div>
-            <a class="btn-light-solid platform__btn ts-lang-href" id="win-download" href="order.html">Оформить доступ</a>
+            <p class="platform__name" id="win-label">Windows</p>
+            <p class="platform__meta mono" id="win-meta">доступно</p>
           </li>
           <li class="platform">
-            <span class="platform__line platform__line--dim" aria-hidden="true"></span>
-            <div class="platform__icon"
-              ><img src="assets/macos-apple.png" width="88" height="88" alt="" decoding="async"
-            /></div>
-            <div class="platform__text">
-              <p class="platform__name" id="mac-label">macOS</p>
-              <p class="platform__meta mono" id="mac-meta">—</p>
+            <div class="platform__icon">
+              <img src="assets/macos-apple.webp" width="88" height="88" alt="" decoding="async" />
             </div>
-            <span class="badge-soon" data-coming-soon>Скоро</span>
+            <p class="platform__name" id="mac-label">macOS</p>
+            <p class="platform__meta mono" id="mac-meta">в доступе с 15 мая</p>
           </li>
           <li class="platform">
-            <span class="platform__line platform__line--dim" aria-hidden="true"></span>
-            <div class="platform__icon platform__icon--linux"
-              ><img src="assets/linux-tux.png" width="104" height="104" alt="" decoding="async"
-            /></div>
-            <div class="platform__text">
-              <p class="platform__name" id="lin-label">Linux</p>
-              <p class="platform__meta mono" id="lin-meta">—</p>
+            <div class="platform__icon platform__icon--linux">
+              <img src="assets/linux-tux.webp" width="104" height="104" alt="" decoding="async" />
             </div>
-            <span class="badge-soon" data-coming-soon>Скоро</span>
+            <p class="platform__name" id="lin-label">Linux</p>
+            <p class="platform__meta mono" id="lin-meta">в доступе с 15 мая</p>
           </li>
         </ul>
-        <p class="dl-footer-note">
-          <a class="btn-ghost ts-lang-href" id="footer-download" href="order.html"
-            ><span id="i18n-dl-footer-link">Перейти к оплате</span></a
-          ><span id="i18n-dl-footer-rest"> · доступ к файлу открывается после оплаты</span>
-        </p>
       </section>
     </main>
 
     <footer class="footer">
       <p>
         <span id="support-label">Поддержка и предложения:</span>
-        <a id="support-footer-link" href="https://t.me/amidioo" target="_blank" rel="noopener noreferrer">t.me/amidioo</a>
+        <a id="support-footer-link" href="mailto:soundpartners@inbox.ru">soundpartners@inbox.ru</a>
       </p>
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a class="ts-lang-href" data-legal-link="contacts" href="contacts.html">Контакты</a>
+        <a class="ts-lang-href" data-legal-link="payment" href="payment.html">Порядок оплаты</a>
+        <a class="ts-lang-href" data-legal-link="refund" href="refund.html">Возврат и отмена</a>
+        <a class="ts-lang-href" data-legal-link="offer" href="offer.html">Оферта</a>
+        <a class="ts-lang-href" data-legal-link="privacy" href="privacy.html">Персональные данные</a>
+      </nav>
       <p class="footer__fine">soundpartners</p>
     </footer>
 
     <script src="lang.js"></script>
     <script src="site-config.js"></script>
+    <script src="analytics.js"></script>
+    <script src="legal-links.js" defer></script>
     <script src="main.js" defer></script>
   </body>
 </html>

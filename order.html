@@ -3,24 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Получить Testosterone Saturator</title>
-    <meta name="description" content="Оплата и получение Testosterone Saturator." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <title>Оплатить Testosterone Saturator</title>
+    <meta name="description" content="Оплата Testosterone Saturator через Cardlink." />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="stylesheet" href="fonts.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#order-main">К содержанию</a>
+    <a class="skip-link" href="#order-main" id="i18n-skip">К содержанию</a>
     <header class="header">
       <a class="header__logo ts-lang-href" href="saturator.html">
-        <img src="assets/mdc-logo.svg" width="200" height="40" alt="MDC" />
+        <img src="assets/mdc-logo-gold.svg" width="200" height="40" alt="MDC" />
         <span class="header__product" data-product-name>Testosterone Saturator</span>
       </a>
-      <div class="lang-switch" aria-label="Language">
+      <div class="lang-switch" id="lang-switch" aria-label="Язык">
         <a class="lang-switch__link" href="?lang=ru" data-lang="ru">RU</a>
         <span class="lang-switch__sep" aria-hidden="true">·</span>
         <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
@@ -29,29 +26,56 @@
 
     <main id="order-main" class="page">
       <section class="card card--dl">
-        <h1 class="h2 h2--lg" id="order-title">ПОЛУЧИТЬ TESTOSTERONE SATURATOR</h1>
+        <h1 class="h2 h2--lg" id="order-title">ОПЛАТИТЬ TESTOSTERONE SATURATOR</h1>
         <p class="apple-lead" id="order-lead" style="max-width: none">
-          Оплати удобным способом, затем подтвердить оплату и скачать архив.
+          Оставь почту, перейди к оплате и после успешного платежа плагин появится в кабинете.
         </p>
 
-        <div style="display: flex; gap: 0.8rem; flex-wrap: wrap; margin: 0.8rem 0 1rem">
-          <a class="btn-light-solid" id="order-pay-link" href="https://t.me/amidioo" target="_blank" rel="noopener noreferrer"
-            >Перейти к оплате</a
-          >
-          <a class="btn-ghost ts-lang-href" href="saturator.html">Назад</a>
-        </div>
-
-        <label style="display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.8rem 0 1rem; color: #d4d4d8">
-          <input id="order-confirm" type="checkbox" />
-          <span id="order-confirm-label">Я оплатил(а), открыть скачивание</span>
-        </label>
-
-        <a class="btn-get" id="order-download" href="releases/testosterone-saturator.zip" download aria-disabled="true">Скачать архив</a>
+        <p class="order-price" id="order-price">
+          <span class="order-price__label">Цена:</span>
+          <del class="order-price__old">14 999 ₽</del>
+          <strong class="order-price__current">499 ₽</strong>
+        </p>
+        <form class="order-form" id="order-form">
+          <label class="order-label" for="order-email" id="order-email-label">Почта</label>
+          <input class="order-input" id="order-email" name="email" type="email" required placeholder="you@example.com" />
+          <p class="order-status" id="order-status" role="status" aria-live="polite" hidden></p>
+          <div class="order-actions" aria-label="Способ оплаты">
+            <button class="order-pay-choice order-pay-choice--primary" id="order-pay-submit" type="submit">
+              <span class="order-pay-choice__eyebrow">RUB</span>
+              <span class="order-pay-choice__title">Карта РФ</span>
+              <span class="order-pay-choice__methods">МИР / карты РФ</span>
+              <span class="order-pay-choice__price">499 ₽</span>
+            </button>
+            <a class="order-pay-choice order-pay-choice--secondary" id="order-worldwide-link" href="#" hidden rel="noopener">
+              <span class="order-pay-choice__eyebrow">BOOSTY</span>
+              <span class="order-pay-choice__title">Worldwide</span>
+              <span class="order-pay-choice__methods">Buy via Boosty</span>
+              <span class="order-pay-choice__price">$10</span>
+            </a>
+          </div>
+          <a class="btn-ghost order-back ts-lang-href" href="saturator.html" id="order-back">Назад</a>
+          <p class="order-note" id="order-note">Покупка привязывается к этой почте: потом можно войти в кабинет и скачать снова.</p>
+        </form>
       </section>
     </main>
 
+    <footer class="footer">
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a class="ts-lang-href" data-legal-link="contacts" href="contacts.html">Контакты</a>
+        <a class="ts-lang-href" data-legal-link="payment" href="payment.html">Порядок оплаты</a>
+        <a class="ts-lang-href" data-legal-link="refund" href="refund.html">Возврат и отмена</a>
+        <a class="ts-lang-href" data-legal-link="offer" href="offer.html">Оферта</a>
+        <a class="ts-lang-href" data-legal-link="privacy" href="privacy.html">Персональные данные</a>
+      </nav>
+      <p class="footer__fine">soundpartners</p>
+    </footer>
+
     <script src="lang.js"></script>
     <script src="site-config.js"></script>
+    <script src="analytics.js"></script>
+    <script src="page-i18n.js"></script>
+    <script src="legal-links.js" defer></script>
     <script src="order.js" defer></script>
   </body>
 </html>

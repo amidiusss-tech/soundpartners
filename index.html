@@ -3,14 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>soundpartners</title>
-    <meta name="description" content="Плагины и софт от soundpartners. Testosterone Saturator." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <title>soundpartners — аудио-плагины VST3</title>
+    <meta name="description" content="soundpartners — независимая команда разработчиков аудио-плагинов. Testosterone Saturator: VST3-сатуратор для плотности, гармоник и агрессивного окраса." />
+    <link rel="canonical" href="https://soundpartners.ru/" />
+    <meta property="og:site_name" content="soundpartners" />
+    <meta property="og:title" content="soundpartners — аудио-плагины VST3" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://soundpartners.ru/" />
+    <meta property="og:description" content="soundpartners — независимая команда разработчиков аудио-плагинов. Testosterone Saturator: VST3-сатуратор для плотности, гармоник и агрессивного окраса." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "soundpartners",
+        "alternateName": "саундпартнерс",
+        "url": "https://soundpartners.ru/",
+        "email": "soundpartners@inbox.ru",
+        "description": "Original audio software and VST3 plugins for music production."
+      }
+    </script>
+    <link rel="stylesheet" href="fonts.css" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="home.css" />
   </head>
@@ -19,16 +32,17 @@
 
     <main id="main" class="home">
       <div class="home__logo-wrap">
-        <img class="home__logo" src="assets/mdc-logo.svg" width="1400" height="260" alt="MDC" />
+        <img class="home__logo" src="assets/mdc-logo-gold.svg" width="1400" height="260" alt="MDC" />
       </div>
 
       <a class="home__link ts-lang-href" href="saturator.html" aria-label="Testosterone Saturator — открыть страницу плагина">
         <div class="home__link-frame">
           <div class="home__link-crop">
             <img
+              id="i18n-home-shot"
               class="home__shot"
-              src="assets/plugin-preview.png"
-              alt="Testosterone Saturator — перейти к описанию и загрузке"
+              src="assets/plugin-preview-ru.webp"
+              alt="Интерфейс VST3-плагина Testosterone Saturator"
               width="760"
               height="420"
               loading="eager"
@@ -37,8 +51,9 @@
           </div>
           <div class="home__price" aria-hidden="true">
             <img
+              id="i18n-home-price"
               class="home__price-img"
-              src="assets/price-tag.png"
+              src="assets/ruprise.webp"
               alt=""
               width="512"
               height="512"
@@ -56,11 +71,20 @@
         <span class="lang-switch__sep" aria-hidden="true">·</span>
         <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
       </div>
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a class="ts-lang-href" data-legal-link="contacts" href="contacts.html">Контакты</a>
+        <a class="ts-lang-href" data-legal-link="payment" href="payment.html">Порядок оплаты</a>
+        <a class="ts-lang-href" data-legal-link="refund" href="refund.html">Возврат и отмена</a>
+        <a class="ts-lang-href" data-legal-link="offer" href="offer.html">Оферта</a>
+        <a class="ts-lang-href" data-legal-link="privacy" href="privacy.html">Персональные данные</a>
+      </nav>
       <p class="footer__fine" style="margin: 0">soundpartners</p>
     </footer>
 
     <script src="lang.js"></script>
     <script src="site-config.js"></script>
+    <script src="analytics.js"></script>
+    <script src="legal-links.js" defer></script>
     <script src="home.js" defer></script>
   </body>
 </html>

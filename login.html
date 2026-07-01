@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <title>Вход в кабинет — soundpartners</title>
+    <meta name="description" content="Вход в кабинет soundpartners для скачивания купленных плагинов." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#login-main" id="i18n-skip">К содержанию</a>
+    <header class="header">
+      <div class="header__bar">
+        <a class="header__logo ts-lang-href" href="index.html">
+          <img src="assets/mdc-logo-gold.svg" width="200" height="40" alt="MDC" />
+          <span class="header__product">soundpartners</span>
+        </a>
+        <div class="header__right">
+          <nav class="nav" id="login-nav" aria-label="Навигация">
+            <a class="ts-lang-href" href="about.html" id="login-nav-about">О нас</a>
+            <a class="ts-lang-href" href="account.html" id="login-nav-account">Кабинет</a>
+          </nav>
+          <div class="lang-switch" id="lang-switch" aria-label="Язык">
+            <a class="lang-switch__link" href="?lang=ru" data-lang="ru">RU</a>
+            <span class="lang-switch__sep" aria-hidden="true">·</span>
+            <a class="lang-switch__link" href="?lang=en" data-lang="en">EN</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="login-main" class="page page--narrow">
+      <section class="card card--dl">
+        <h1 class="h2 h2--lg" id="login-title">Вход в кабинет</h1>
+        <p class="apple-lead" id="login-lead" style="max-width: none">
+          Введите почту, на которую покупали плагины. Мы отправим ссылку для входа.
+        </p>
+
+        <form class="order-form" id="login-form">
+          <label class="order-label" for="login-email" id="login-email-label">Почта</label>
+          <input class="order-input" id="login-email" name="email" type="email" required placeholder="you@example.com" />
+          <p class="order-status" id="login-status" role="status" aria-live="polite" hidden></p>
+          <div class="order-actions">
+            <button class="btn-get" id="login-submit" type="submit">Отправить ссылку</button>
+          </div>
+          <p class="order-note" id="login-note">Письмо отправляется с soundpartners@yandex.com. Ссылка работает 20 минут.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav class="footer-legal" aria-label="Юридическая информация">
+        <a class="ts-lang-href" data-legal-link="contacts" href="contacts.html">Контакты</a>
+        <a class="ts-lang-href" data-legal-link="payment" href="payment.html">Порядок оплаты</a>
+        <a class="ts-lang-href" data-legal-link="refund" href="refund.html">Возврат и отмена</a>
+        <a class="ts-lang-href" data-legal-link="offer" href="offer.html">Оферта</a>
+        <a class="ts-lang-href" data-legal-link="privacy" href="privacy.html">Персональные данные</a>
+      </nav>
+      <p class="footer__fine">soundpartners</p>
+    </footer>
+
+    <script src="lang.js"></script>
+    <script src="site-config.js"></script>
+    <script src="analytics.js"></script>
+    <script src="page-i18n.js"></script>
+    <script src="legal-links.js" defer></script>
+    <script src="login.js" defer></script>
+  </body>
+</html>

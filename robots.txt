@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soundpartners.ru/sitemap.xml
+Host: soundpartners.ru
